@@ -40,4 +40,5 @@ A frontend e-commerce application inspired by Amazon, built using HTML, CSS and 
 ## Author
 
 Abdul Wahid
+(inspired by SuperSimpleDev)
 
